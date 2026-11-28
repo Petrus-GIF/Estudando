@@ -423,41 +423,43 @@
          ======================================================= */
 
       var TURNO = {
-        data: "21/11/2026",
+        data: "28/11/2026",
         hora: "18:39",
 
         // descarregamento
-        d1: 45.0,
-        oferta: 44.73,
-        ofertado: 38.73,
-        capacidade: 45.0,
-        realizado: 30.0,
+        d1: 54.0,
+        oferta: 53.75,
+        ofertado: 47.75,
+        capacidade: 53.75,
+        realizado: 39.0,
 
         // pátio
-        recepcao: 6,
-        vvs: 7,
-        classificacao: 3,
-        ctr: 3,
+        recepcao: 1,
+        vvs: 8,
+        classificacao: 5,
+        ctr: 5,
+        ctrNota: "02 dos 05 liberados",
         // lotes em formação e o(s) trem(ns) para onde vão
-        formacaoLotes: 1,
-        formacao: ["M027"],
-        gdu: 6,
-        gdt: 14,
+        formacaoLotes: 4,
+        formacao: ["M025", "M027", "M029", "1M031"],
+        gdu: 0,
+        gdt: 34,
+        bufferNota: "manobra concluída para liberar 30 GDU, aguardando o PCM no GPV",
 
         // tração
-        sentido: "Atrás",
+        sentido: "A Frente",
         emDescarga: "M03",
         emDescargaObs: "D+1",
-        liberado: "M01",
+        liberado: "1M7",
         liberadoObs: "D+1",
-        pulmao: 0,
+        pulmao: 2,
         ultimaPartida: "M023",
 
         // complicações do turno; deixe [] quando não houver nada a registrar
         observacoes: [
-          "Tração atrás e pulmão zerado;",
-          "Evacuação do prédio (COI) e abastecimento do PIAL fora das 06h50 às 12h50 — reflexo no ciclo ferrovia e no TMM;",
-          "15h — VV6, VV7 e VV8 com sonda atuada; VV2 e VV6 em segregação de material.",
+          "GDU zerado no buffer, mas a manobra concluiu para liberar 30 GDU — aguardando o PCM no GPV;",
+          "Sem complemento GDU: 1º e 3º do M007 partiram com 110 GDU cada, sem previsão;",
+          "01 lote em Ret-Fila CTR; desvio acima por circulação no X04 e classificação de 18 vagões.",
         ],
 
         // rodapé: trocar as turmas a cada passagem
