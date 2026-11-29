@@ -423,43 +423,41 @@
          ======================================================= */
 
       var TURNO = {
-        data: "28/11/2026",
-        hora: "18:39",
+        data: "29/11/2026",
+        hora: "18:27",
 
         // descarregamento
-        d1: 54.0,
-        oferta: 53.75,
-        ofertado: 47.75,
-        capacidade: 53.75,
-        realizado: 39.0,
+        d1: 50.0,
+        oferta: 50.86,
+        ofertado: 44.86,
+        capacidade: 50.86,
+        realizado: 38.0,
 
         // pátio
-        recepcao: 1,
+        recepcao: 3,
         vvs: 8,
-        classificacao: 5,
-        ctr: 5,
-        ctrNota: "02 dos 05 liberados",
+        classificacao: 3,
+        ctr: 4,
         // lotes em formação e o(s) trem(ns) para onde vão
-        formacaoLotes: 4,
-        formacao: ["M025", "M027", "M029", "1M031"],
-        gdu: 0,
-        gdt: 34,
-        bufferNota: "manobra concluída para liberar 30 GDU, aguardando o PCM no GPV",
+        formacaoLotes: 2,
+        formacao: ["M031", "1M033"],
+        gdu: 30,
+        gdt: 18,
 
         // tração
-        sentido: "A Frente",
-        emDescarga: "M03",
+        sentido: "Empate",
+        emDescarga: "M05",
         emDescargaObs: "D+1",
-        liberado: "1M7",
+        liberado: "2M7",
         liberadoObs: "D+1",
-        pulmao: 2,
-        ultimaPartida: "M023",
+        pulmao: 0,
+        ultimaPartida: "M029",
 
         // complicações do turno; deixe [] quando não houver nada a registrar
         observacoes: [
-          "GDU zerado no buffer, mas a manobra concluiu para liberar 30 GDU — aguardando o PCM no GPV;",
-          "Sem complemento GDU: 1º e 3º do M007 partiram com 110 GDU cada, sem previsão;",
-          "01 lote em Ret-Fila CTR; desvio acima por circulação no X04 e classificação de 18 vagões.",
+          "Tração em empate e pulmão zerado;",
+          "Ciclo ferrovia e TMM elevados por tração atrás e espera de equipe de viagem;",
+          "Desvio de locos acima — tempo de M.I., classificação de vagão e circulação de lotes no X04.",
         ],
 
         // rodapé: trocar as turmas a cada passagem

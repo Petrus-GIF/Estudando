@@ -1,24 +1,22 @@
 🚂🚂🚂*Resumo TFPM*🚂🚂🚂
-D+1: 54.00
-Oferta: 53.75
-Ofertado: 47.75
-Capacidade: 53.75
-Realizado: 39
-Última partida: M023
-Tração A Frente: (M03 em descarga D+1 /// Tração: 1M7 D+1)
-02 loco no Pulmão
+D+1: 50.00
+Oferta: 50.86
+Ofertado: 44.86
+Capacidade: 50.86
+Realizado: 38
+Última partida: M029
+Tração Empate: (M05 em descarga D+1 /// Tração: 2M7 D+1)
+00 loco no Pulmão
 
-Recepção: 01 lote
+Recepção: 03 lotes
 VVs: 08 lotes
-Classificação: 05
-Formação: M025 / M027 / M029 / 1M031
-CTR: 05 lotes, sendo 02 liberados
+Classificação: 03
+Formação: M031 / 1M033
+CTR: 04
 Buffer:
-34 GDTs + 00 GDU — a manobra concluiu agora há pouco para liberar 30 GDU (aguardando o PCM liberar no GPV)
+18 GDTs + 30 GDU
 
 *Observações:*
-- Turma A se apresentando com 26 maquinistas;
-- Sem complemento GDU: 1º e 3º do M007 partiram com 110 GDU cada; sem previsão até o momento;
-- 01 lote em RET-FILA CTR;
-- Desvio acima por excesso de circulação de lotes no X04 e classificação de vagões (18 vgs);
-- 6h — VV1 entupimento TR1103 / VV2 blend com VV1 FCSS x PPCJ / VV7 aguardando mudança de tripper ER5 / VV3 segregação M204261 para pátio sul / VV6 falha na trava de saída / VV8 segregação M204263 sequenciado para ER5, em operação com VV7.
+- Ciclo ferrovia elevado por tração atrás e espera de equipe de viagem; TMM elevado por tração atrás;
+- Desvio de locos acima por tempo de M.I. no X04, classificação de vagão e circulação de lotes no X04;
+- Tração em empate, pulmão zerado.
