@@ -1,22 +1,26 @@
 🚂🚂🚂*Resumo TFPM*🚂🚂🚂
-D+1: 50.00
-Oferta: 50.86
-Ofertado: 44.86
-Capacidade: 50.86
-Realizado: 38
-Última partida: M029
-Tração Empate: (M05 em descarga D+1 /// Tração: 2M7 D+1)
+D+1: 41.00
+Oferta: 38.73
+Ofertado: 26.73
+Capacidade: 38.73
+Realizado: 22
+Última partida: M015
+Tração Atrás: (2M03 em descarga D+1 /// Tração: M01 D+1)
 00 loco no Pulmão
 
-Recepção: 03 lotes
-VVs: 08 lotes
+Recepção: 06 lotes
+VVs: 05 lotes
 Classificação: 03
-Formação: M031 / 1M033
-CTR: 04
+Formação: M017 / 2M019
+CTR: 03
 Buffer:
-18 GDTs + 30 GDU
+34 GDTs + 10 GDU
 
 *Observações:*
-- Ciclo ferrovia elevado por tração atrás e espera de equipe de viagem; TMM elevado por tração atrás;
-- Desvio de locos acima por tempo de M.I. no X04, classificação de vagão e circulação de lotes no X04;
-- Tração em empate, pulmão zerado.
+- Oferta inferior ao D+1, devido ajuste na circulação de trens na região de QMA em decorrência da falta de equipe de viagem;
+- TMM acima do programa por ociosidade e manutenção no X04;
+- Ciclo acima por ociosidade e lote na formação aguardando descarga;
+- Tração atrás;
+- 03h — VV4 e VV7 vagão aplicado / ociosidades;
+- 15h — Ociosidade por defeito da locomotiva 808 do M106 no km 819 e tempo de M.I. programado em D-1 na região de Marabá;
+- VV1 atraso de MO / TR1110 falha geral / VV7 aguardando finalizar o VV8 devido injeção de pátio M (26%).
