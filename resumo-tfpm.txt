@@ -1,26 +1,23 @@
 🚂🚂🚂*Resumo TFPM*🚂🚂🚂
-D+1: 41.00
-Oferta: 38.73
-Ofertado: 26.73
-Capacidade: 38.73
-Realizado: 22
-Última partida: M015
-Tração Atrás: (2M03 em descarga D+1 /// Tração: M01 D+1)
+D+1: 54.00
+Oferta: 54.20
+Ofertado: 48.15
+Capacidade: 54.20
+Realizado: 39.5
+Última partida: M023
+Tração A Frente: (2M03 em descarga D+1 /// Tração: M05 D+1)
 00 loco no Pulmão
 
-Recepção: 06 lotes
-VVs: 05 lotes
+Recepção: 07 lotes
+VVs: 06 lotes
 Classificação: 03
-Formação: M017 / 2M019
-CTR: 03
+Formação: M25 / M027 / 1M029
+CTR: 05
 Buffer:
-34 GDTs + 10 GDU
+18 GDTs + 22 GDU
 
 *Observações:*
-- Oferta inferior ao D+1, devido ajuste na circulação de trens na região de QMA em decorrência da falta de equipe de viagem;
-- TMM acima do programa por ociosidade e manutenção no X04;
-- Ciclo acima por ociosidade e lote na formação aguardando descarga;
-- Tração atrás;
-- 03h — VV4 e VV7 vagão aplicado / ociosidades;
-- 15h — Ociosidade por defeito da locomotiva 808 do M106 no km 819 e tempo de M.I. programado em D-1 na região de Marabá;
-- VV1 atraso de MO / TR1110 falha geral / VV7 aguardando finalizar o VV8 devido injeção de pátio M (26%).
+- Desvio de locos acima do programa por tempo de M.I. no PIAL por baixo;
+- Pulmão zerado;
+- 15h — VV2 atuação de chave detector de rasgo TR1103 / VV5 ociosidade normal do sistema / VV8 segregação de material 3ºM006/06 SFCK para P322 / VV8 ociosidade normal do sistema;
+- 18h — V06 ociosidade normal do sistema.
