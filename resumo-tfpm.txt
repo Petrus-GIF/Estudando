@@ -1,23 +1,23 @@
 🚂🚂🚂*Resumo TFPM*🚂🚂🚂
-D+1: 54.00
-Oferta: 54.20
-Ofertado: 48.15
-Capacidade: 54.20
-Realizado: 39.5
-Última partida: M023
-Tração A Frente: (2M03 em descarga D+1 /// Tração: M05 D+1)
+D+1: 48.00
+Oferta: 47.21
+Ofertado: 41.21
+Capacidade: 47.21
+Realizado: 31
+Última partida: M021
+Tração Atrás: (2M03 em descarga D+1 /// Tração: M01 D+1)
 00 loco no Pulmão
 
-Recepção: 07 lotes
+Recepção: 04 lotes
 VVs: 06 lotes
 Classificação: 03
-Formação: M25 / M027 / 1M029
-CTR: 05
+Formação: M23 / 2M025
+CTR: 04
 Buffer:
-18 GDTs + 22 GDU
+20 GDUs e 26 GDTs no freio, que foi liberado 18:10
 
 *Observações:*
-- Desvio de locos acima do programa por tempo de M.I. no PIAL por baixo;
-- Pulmão zerado;
-- 15h — VV2 atuação de chave detector de rasgo TR1103 / VV5 ociosidade normal do sistema / VV8 segregação de material 3ºM006/06 SFCK para P322 / VV8 ociosidade normal do sistema;
-- 18h — V06 ociosidade normal do sistema.
+- Tração atrás;
+- TMM acima devido manobra com ociosidade e tração atrás;
+- 50 vagões de ANS, previsão de recebimento em D+2;
+- 18h — VV04 troca de rolo TR1107 / desacoplar acionamento M1 EP6.
