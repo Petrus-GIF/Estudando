@@ -1,23 +1,27 @@
 🚂🚂🚂*Resumo TFPM*🚂🚂🚂
 D+1: 48.00
-Oferta: 47.21
-Ofertado: 41.21
-Capacidade: 47.21
-Realizado: 31
-Última partida: M021
-Tração Atrás: (2M03 em descarga D+1 /// Tração: M01 D+1)
+Oferta: 53.23
+Ofertado: 51.53
+Capacidade: 48.00
+Realizado: 37.5
+Última partida: M023
+Tração Empate: (1M9 em descarga D+1 /// Tração: M09 D+1)
 00 loco no Pulmão
 
-Recepção: 04 lotes
-VVs: 06 lotes
-Classificação: 03
-Formação: M23 / 2M025
+Recepção: 06 lotes
+VVs: 07 lotes
+Classificação: 05
+Formação: M25 / M027 / 3M029
 CTR: 04
 Buffer:
-20 GDUs e 26 GDTs no freio, que foi liberado 18:10
+16 GDT + 16 GDU
 
 *Observações:*
-- Tração atrás;
-- TMM acima devido manobra com ociosidade e tração atrás;
-- 50 vagões de ANS, previsão de recebimento em D+2;
-- 18h — VV04 troca de rolo TR1107 / desacoplar acionamento M1 EP6.
+- Tração em empate;
+- TMM acima devido manobra com ociosidades;
+- 60 vagões de ANS, previsão de recebimento em D+2;
+- Desvio acima do programa devido restrição de via e excesso de lotes circulando no X04;
+- Ociosidades / separação VV2;
+- 06h — VV4, VV6 e VV8 segregação de materiais / VV2 desacoplamento de vagões;
+- 09h — VV2 desacoplamento de vagões na saída do giro; segregação de material do M11409 destinado para formação de carga de SPOT estratégico no pátio norte; VV5 e VV6 segregação de material devido M014/09 SHSN destinado para R264;
+- 12h — Segregação.
