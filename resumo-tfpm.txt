@@ -1,26 +1,22 @@
 🚂🚂🚂*Resumo TFPM*🚂🚂🚂
-D+1: 45.00
-Oferta: 48.27
-Ofertado: 36.27
-Capacidade: 45.27
-Realizado: 34
-Última partida: M023
-Tração Empate: (M01 em descarga D+1 /// Tração: M01 D+1)
+D+1: 52.00
+Oferta: 59.21
+Ofertado: 47.21
+Capacidade: 52.00
+Realizado: 40
+Última partida: M025
+Tração Empate: (2M05 em descarga D+1 /// Tração: M05 D+1)
 00 loco no Pulmão
 
-Recepção: 05 lotes
+Recepção: 10 lotes
 VVs: 07 lotes
 Classificação: 03 lotes
-Formação: M25 / M027
-CTR: 03 lotes
+Formação: M27 / 2M29
+CTR: 06 lotes
 Buffer:
-22 GDUs + 14 GDTs
+14 GDUs e 36 GDTs
 
 *Observações:*
-- Queda de sinalização de todas as consoles do TFPM de 09:40 até 10:21;
-- Ciclo ferrovia e TMM acima por reflexo de tração, precaução de via, ociosidade e vazamento na cauda do M001;
-- Desvio de locos acima por M.I. no X4;
-- Tração em empate;
-- 6h — VV4 aguardando abertura de área ER3 / VV1 avaria no M06 da translação ER2 / VV3 aguardando abertura de área EP2 / VV8 aguardando retirada de corpo estranho da grelha dos alimentadores;
-- 09h — VV1 e VV3 avaria no M06 da translação ER2 / VV3 aguardando abertura de área EP2 / VV8 aguardando retirada de corpo estranho da grelha dos alimentadores / VV4 atuação de sonda ER3;
-- 12h — VV8 segregação de material.
+- Trilho quebrado na linha 4C da Recepção. Equipe trabalhou e liberou para circulação normal às 13:04h;
+- TMM e ciclo ferrovia elevados por tração atrás e 30 vagões que aguardaram os 72 do M106;
+- Tração atrás.
