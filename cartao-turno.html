@@ -423,41 +423,41 @@
          ======================================================= */
 
       var TURNO = {
-        data: "15/12/2026",
-        hora: "19:05",
+        data: "18/12/2026",
+        hora: "18:28",
 
         // descarregamento
-        d1: 52.0,
-        oferta: 59.21,
-        ofertado: 47.21,
-        capacidade: 52.0,
-        realizado: 40.0,
+        d1: 51.0,
+        oferta: 50.59,
+        ofertado: 44.59,
+        capacidade: 50.59,
+        realizado: 36.0,
 
         // pátio
-        recepcao: 10,
-        vvs: 7,
-        classificacao: 3,
-        ctr: 6,
+        recepcao: 8,
+        vvs: 6,
+        classificacao: 4,
+        ctr: 4,
         // lotes em formação e o(s) trem(ns) para onde vão
         formacaoLotes: 2,
-        formacao: ["M27", "2M29"],
-        gdu: 14,
-        gdt: 36,
+        formacao: ["M27", "M029"],
+        gdu: 26,
+        gdt: 16,
 
         // tração
-        sentido: "Empate",
-        emDescarga: "2M05",
+        sentido: "A Frente",
+        emDescarga: "M01",
         emDescargaObs: "D+1",
-        liberado: "M05",
+        liberado: "M03",
         liberadoObs: "D+1",
         pulmao: 0,
         ultimaPartida: "M025",
 
         // complicações do turno; deixe [] quando não houver nada a registrar
         observacoes: [
-          "Trilho quebrado na linha 4C da Recepção — liberado para circulação normal às 13h04;",
-          "Tração em empate e pulmão zerado;",
-          "30 vagões aguardaram os 72 do M106 — reflexo no TMM e no ciclo ferrovia.",
+          "D+1, oferta, ofertado e capacidade não estão atualizando automaticamente pela planilha do Integrador;",
+          "MCH W94 travada para reta — impacto no desvio e na retirada de locos no PIAL; liberada às 11h45;",
+          "Pulmão zerado.",
         ],
 
         // rodapé: trocar as turmas a cada passagem

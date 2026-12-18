@@ -1,22 +1,24 @@
 🚂🚂🚂*Resumo TFPM*🚂🚂🚂
-D+1: 52.00
-Oferta: 59.21
-Ofertado: 47.21
-Capacidade: 52.00
-Realizado: 40
+D+1: 51.00
+Oferta: 50.59
+Ofertado: 44.59
+Capacidade: 50.59
+Realizado: 36
 Última partida: M025
-Tração Empate: (2M05 em descarga D+1 /// Tração: M05 D+1)
+Tração A Frente: (M01 em descarga D+1 /// Tração: M03 D+1)
 00 loco no Pulmão
 
-Recepção: 10 lotes
-VVs: 07 lotes
-Classificação: 03 lotes
-Formação: M27 / 2M29
-CTR: 06 lotes
+Recepção: 08 lotes
+VVs: 06 lotes
+Classificação: 04 lotes
+Formação: M27 / M029
+CTR: 04 lotes
 Buffer:
-14 GDUs e 36 GDTs
+26 GDUs e 16 GDTs
 
 *Observações:*
-- Trilho quebrado na linha 4C da Recepção. Equipe trabalhou e liberou para circulação normal às 13:04h;
-- TMM e ciclo ferrovia elevados por tração atrás e 30 vagões que aguardaram os 72 do M106;
-- Tração atrás.
+- Os indicadores de descarregamento (D+1, Oferta, Ofertado e Capacidade) não estão sendo atualizados automaticamente a partir da planilha do Integrador;
+- Impacto no desvio e na retirada de locos no PIAL: MCH W94 travada para reta. Liberada para circulação normal às 11:45;
+- 6h — VV6 aguardando abertura de área para EP5 / VV1 entupimento no TR1301 / VV8 aguardando área para EP5;
+- 9h — VV1 entupimento no TR1301 / VV8 aguardando abertura de área para EP5 / VV4 vagão aplicado;
+- 12h — VV5 aguardando abertura de área para EP5 / VV8 vagões aplicados.
