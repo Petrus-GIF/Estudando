@@ -423,41 +423,42 @@
          ======================================================= */
 
       var TURNO = {
-        data: "18/12/2026",
-        hora: "18:28",
+        data: "19/12/2026",
+        hora: "18:52",
 
         // descarregamento
         d1: 51.0,
-        oferta: 50.59,
-        ofertado: 44.59,
-        capacidade: 50.59,
-        realizado: 36.0,
+        oferta: 55.8,
+        ofertado: 55.8,
+        capacidade: 52.0,
+        realizado: 41.5,
 
         // pátio
-        recepcao: 8,
-        vvs: 6,
-        classificacao: 4,
-        ctr: 4,
+        recepcao: 9,
+        vvs: 7,
+        classificacao: 5,
+        ctr: 6,
         // lotes em formação e o(s) trem(ns) para onde vão
-        formacaoLotes: 2,
-        formacao: ["M27", "M029"],
-        gdu: 26,
-        gdt: 16,
+        formacaoLotes: 3,
+        formacao: ["M029", "M031", "2M033"],
+        gdu: 24,
+        gdt: 4,
+        bufferNota: "+ 32 GDT liberados no freio",
 
         // tração
-        sentido: "A Frente",
-        emDescarga: "M01",
+        sentido: "Empate",
+        emDescarga: "2M09",
         emDescargaObs: "D+1",
-        liberado: "M03",
+        liberado: "1M11",
         liberadoObs: "D+1",
         pulmao: 0,
-        ultimaPartida: "M025",
+        ultimaPartida: "M027",
 
         // complicações do turno; deixe [] quando não houver nada a registrar
         observacoes: [
-          "D+1, oferta, ofertado e capacidade não estão atualizando automaticamente pela planilha do Integrador;",
-          "MCH W94 travada para reta — impacto no desvio e na retirada de locos no PIAL; liberada às 11h45;",
-          "Pulmão zerado.",
+          "Buffer em 04 GDT, mas há 32 GDT liberados no freio;",
+          "Tração em empate e pulmão zerado — manobra acima do orçado, impactando a retirada dos viradores;",
+          "Redução na partida do trem para a Mina por atestado da equipe de 16h.",
         ],
 
         // rodapé: trocar as turmas a cada passagem

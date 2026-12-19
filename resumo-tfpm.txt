@@ -1,24 +1,25 @@
 🚂🚂🚂*Resumo TFPM*🚂🚂🚂
 D+1: 51.00
-Oferta: 50.59
-Ofertado: 44.59
-Capacidade: 50.59
-Realizado: 36
-Última partida: M025
-Tração A Frente: (M01 em descarga D+1 /// Tração: M03 D+1)
+Oferta: 55.80
+Ofertado: 55.80
+Capacidade: 52.00
+Realizado: 41.5
+Última partida: M027
+Tração Empate: (2M09 em descarga D+1 /// Tração: 1M11 D+1)
 00 loco no Pulmão
 
-Recepção: 08 lotes
-VVs: 06 lotes
-Classificação: 04 lotes
-Formação: M27 / M029
-CTR: 04 lotes
+Recepção: 09 lotes
+VVs: 07 lotes
+Classificação: 05 lotes
+Formação: M029 / M031 / 2M033
+CTR: 06 lotes
 Buffer:
-26 GDUs e 16 GDTs
+24 GDUs e 04 GDTs (32 GDTs liberados no freio)
 
 *Observações:*
-- Os indicadores de descarregamento (D+1, Oferta, Ofertado e Capacidade) não estão sendo atualizados automaticamente a partir da planilha do Integrador;
-- Impacto no desvio e na retirada de locos no PIAL: MCH W94 travada para reta. Liberada para circulação normal às 11:45;
-- 6h — VV6 aguardando abertura de área para EP5 / VV1 entupimento no TR1301 / VV8 aguardando área para EP5;
-- 9h — VV1 entupimento no TR1301 / VV8 aguardando abertura de área para EP5 / VV4 vagão aplicado;
-- 12h — VV5 aguardando abertura de área para EP5 / VV8 vagões aplicados.
+- Tração em empate;
+- Ciclo TFPM elevado por tração atrás;
+- Redução na partida do trem para a Mina por atestado da equipe de 16h;
+- Desvio de locos acima do programa por restrição de via e excesso de circulação de lotes no X04;
+- 06h — VV5 vagões aplicados / manobra acima do orçado por tração atrás, impactando a retirada dos viradores;
+- 09h — Manobra acima do orçado por tração atrás, impactando a retirada dos viradores, defeito de vagão e troca de turno.
