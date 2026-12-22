@@ -1,25 +1,26 @@
 🚂🚂🚂*Resumo TFPM*🚂🚂🚂
-D+1: 51.00
-Oferta: 55.80
-Ofertado: 55.80
-Capacidade: 52.00
-Realizado: 41.5
-Última partida: M027
-Tração Empate: (2M09 em descarga D+1 /// Tração: 1M11 D+1)
+D+1: 47.00
+Oferta: 49.38
+Ofertado: 37.38
+Capacidade: 47.00
+Realizado: 31.5
+Última partida: M019
+Tração Atrás: (1M1 em descarga D+1 /// Tração: 2M31)
 00 loco no Pulmão
 
-Recepção: 09 lotes
-VVs: 07 lotes
-Classificação: 05 lotes
-Formação: M029 / M031 / 2M033
-CTR: 06 lotes
+Recepção: 06 lotes
+VVs: 06 lotes
+Classificação: 04 lotes
+Formação: M023 / M025 / 1M027
+CTR: 05 lotes
 Buffer:
-24 GDUs e 04 GDTs (32 GDTs liberados no freio)
+24 GDUs e 10 GDTs
 
 *Observações:*
-- Tração em empate;
-- Ciclo TFPM elevado por tração atrás;
-- Redução na partida do trem para a Mina por atestado da equipe de 16h;
-- Desvio de locos acima do programa por restrição de via e excesso de circulação de lotes no X04;
-- 06h — VV5 vagões aplicados / manobra acima do orçado por tração atrás, impactando a retirada dos viradores;
-- 09h — Manobra acima do orçado por tração atrás, impactando a retirada dos viradores, defeito de vagão e troca de turno.
+- Tração atrás;
+- Defeito de vagão no M001;
+- Ciclo Porto acima por segregação;
+- Desvio de locos acima do programa por tempo de M.I. por baixo do PIAL;
+- 3h — Segregação;
+- 9h — VV7 priorizando formação de pilha de IOCI no pátio norte M118201 / VV8 segregação por formação de pilha de reservação;
+- VV8 segregação de IOCI para o pátio norte / VV1 e VV4 segregação de material por lotes direcionados para 1331 / VV5 e VV8 segregação de IOCJ para o pátio norte.
