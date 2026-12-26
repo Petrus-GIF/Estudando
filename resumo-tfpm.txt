@@ -1,26 +1,24 @@
 🚂🚂🚂*Resumo TFPM*🚂🚂🚂
-D+1: 47.00
-Oferta: 49.38
-Ofertado: 37.38
-Capacidade: 47.00
-Realizado: 31.5
-Última partida: M019
-Tração Atrás: (1M1 em descarga D+1 /// Tração: 2M31)
-00 loco no Pulmão
+D+1: 52.00
+Oferta: 55.88
+Ofertado: 52.88
+Capacidade: 52.88
+Realizado: 38
+Última partida: M025
+Tração A Frente: (2M1 em descarga D+1 /// Tração: 2M11 D+1)
+17 locos no Pulmão
 
-Recepção: 06 lotes
-VVs: 06 lotes
-Classificação: 04 lotes
-Formação: M023 / M025 / 1M027
-CTR: 05 lotes
+Recepção: 11 lotes
+VVs: 08 lotes
+Classificação: 04
+Formação: M027 / M029 / 1M031
+CTR: 05
 Buffer:
-24 GDUs e 10 GDTs
+04 GDT + 14 GDU
 
 *Observações:*
-- Tração atrás;
-- Defeito de vagão no M001;
-- Ciclo Porto acima por segregação;
-- Desvio de locos acima do programa por tempo de M.I. por baixo do PIAL;
-- 3h — Segregação;
-- 9h — VV7 priorizando formação de pilha de IOCI no pátio norte M118201 / VV8 segregação por formação de pilha de reservação;
-- VV8 segregação de IOCI para o pátio norte / VV1 e VV4 segregação de material por lotes direcionados para 1331 / VV5 e VV8 segregação de IOCJ para o pátio norte.
+- Ciclo ferroviário acima do programa por excesso de lotes vazios no pátio, ocasionado por furo na grade de equipes de viagem, vagão retido na Formação, QLP Operação e segregação no porto;
+- Redução na partida do trem das Minas por evento da loco 836 no M023;
+- 12h — V05 nível alto dos alimentadores / V6 TR114 emergência 11/12 / V08 segregação de material do M102/25 FCSS destinado para S242 PPCJ;
+- 15h — Os mesmos, mais VV4 limpeza dos alimentadores / VV6 segregação de material / VV7 sonda na ER6 / VV8 anticolisão EP5 com RP9;
+- 18h — V06 segregação de material / V04 atuação de sonda de nível da tremonha.
