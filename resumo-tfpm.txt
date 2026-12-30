@@ -1,24 +1,23 @@
 🚂🚂🚂*Resumo TFPM*🚂🚂🚂
-D+1: 52.00
-Oferta: 55.88
-Ofertado: 52.88
-Capacidade: 52.88
-Realizado: 38
-Última partida: M025
-Tração A Frente: (2M1 em descarga D+1 /// Tração: 2M11 D+1)
-17 locos no Pulmão
+D+1: 51.00
+Oferta: 52.71
+Ofertado: 43.71
+Capacidade: 52.71
+Realizado: 36.5
+Última partida: M023
+Tração A Frente: (1M05 em descarga D+1 /// Tração: M09 D+1)
+10 locos no Pulmão
 
-Recepção: 11 lotes
-VVs: 08 lotes
-Classificação: 04
-Formação: M027 / M029 / 1M031
-CTR: 05
+Recepção: 04 lotes
+VVs: 07 lotes
+Classificação: 02
+Formação: M025 / 03 lotes M027
+CTR: 04
 Buffer:
-04 GDT + 14 GDU
+18 GDT + 10 GDU
 
 *Observações:*
-- Ciclo ferroviário acima do programa por excesso de lotes vazios no pátio, ocasionado por furo na grade de equipes de viagem, vagão retido na Formação, QLP Operação e segregação no porto;
-- Redução na partida do trem das Minas por evento da loco 836 no M023;
-- 12h — V05 nível alto dos alimentadores / V6 TR114 emergência 11/12 / V08 segregação de material do M102/25 FCSS destinado para S242 PPCJ;
-- 15h — Os mesmos, mais VV4 limpeza dos alimentadores / VV6 segregação de material / VV7 sonda na ER6 / VV8 anticolisão EP5 com RP9;
-- 18h — V06 segregação de material / V04 atuação de sonda de nível da tremonha.
+- Desvio de locos não gerou;
+- Locos na oficina que não estão na contagem por falta de check (foram liberadas no fim da jornada);
+- 15h — VV2 segregação do 3M104/29 FCSS pátio sul / VV4 TR1104 nível alto do chute / VV7 TR1114 emergência 5 e 6 por borda de correia / ociosidade por ciclo de viagem acima do programa devido M.I. na singela I no D-1;
+- 18h — Ociosidade por ciclo de viagem acima do programa devido M.I. na singela 1 no D-1 / VV2 aguardando programação por priorização de descarga direta / VV8 restrição TR1114.
